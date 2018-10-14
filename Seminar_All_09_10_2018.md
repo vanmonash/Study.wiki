@@ -10,6 +10,5 @@ Induction, many specific to more general
 Deduction, general to more specific
 02. nature vs nurture process
 
-Machine learning, Bayes' theorem
-reduce uncertainty through data, want to learn something.
+Machine learning, Bayes' theorem reduce uncertainty through data, want to learn something.
 probability theory: the result is consistent
